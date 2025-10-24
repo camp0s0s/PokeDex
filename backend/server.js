@@ -55,5 +55,5 @@ app.get("/api/pokemon/:nameOrId",async(req,res)=>{
 
 
 app.listen(port,()=>{
-    console.log( `Servidor rodando em https://localhost:${post}`)
+    console.log( `Servidor rodando em https://localhost:${port}`)
 })
